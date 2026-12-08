@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>study case pa iqbal</title>
+</head>
+<body>
+    <script>
+        let bunga = 0;
+        let saldo = 0;
+        for(let i = 1; i <=12; i++){
+            saldo += 50000
+            if(i % 2 == 0){
+                saldo += 10000
+            }if (i % 3 == 0){
+                let bunga = saldo * 0.02;
+                saldo += bunga;
+            }
+            console.log("saldo bulan ke-" + i + " = " + saldo);
+            console.log("bunga bulan ke-" + i + " = " + bunga);
+        }
+
+    </script>
+</body>
+</html>
